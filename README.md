@@ -25,20 +25,12 @@ The project moves through a full analytics pipeline: raw CSV data is cleaned and
 
 ```
 .
-├── data/
-│   └── customer_shopping_data.csv       # raw dataset
-├── notebooks/
-│   └── data_cleaning.ipynb              # cleaning, imputation, feature engineering
-├── sql/
-│   └── business_queries.sql             # the 10 business-question queries
-├── dashboard/
-│   └── customer_shopping_dashboard.pbix # Power BI dashboard
-├── report/
-│   └── Customer_Shopping_Behavior_Analysis_Report.pdf
+├── customer_shopping_behavior.csv                   # raw dataset
+├── customer_shopping_behaviour_analysis.ipynb       # cleaning, imputation, feature engineering, load to PostgreSQL
+├── customer behavior dashboard.pbix                 # Power BI dashboard
+├── Customer_Shopping_Behavior_Analysis_Report.pdf   # full analysis report
 └── README.md
 ```
-
-> Adjust the folder names above to match how you've actually organized the repo.
 
 ## Data Preparation
 
